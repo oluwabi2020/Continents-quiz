@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+/* Main Card */
+.container {
+  background: white;
+  padding: 40px;
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Score Section */
+.horizontal-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+#score {
+  background: #4e73df;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+/* Country Name */
+#countryName {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Input Field */
+.answer-container input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.answer-container input:focus {
+  border-color: #4e73df;
+  outline: none;
+  box-shadow: 0 0 10px rgba(78, 115, 223, 0.3);
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4e73df, #224abe);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Correct & Wrong Icons */
+.checkmark {
+  margin-left: 10px;
+  color: #1cc88a;
+  font-size: 18px;
+}
+
+.cross {
+  margin-left: 10px;
+  color: #e74a3b;
+  font-size: 18px;
+}
+
+/* Restart Button */
+.restart-button {
+  display: inline-block;
+  padding: 15px 25px;
+  background: #4e73df;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 18px;
+  margin-top: 50px;
+  transition: 0.3s ease;
+}
+
+.restart-button:hover {
+  background: #224abe;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
